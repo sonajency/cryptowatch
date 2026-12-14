@@ -94,3 +94,29 @@ The snapshot could be replaced by live data without any account or key, using fr
 ### Symbol Normalization
 Symbols ending with -USD were normalized
 before duplicate removal and price cleaning.
+### Post Cleaning Results
+- Original posts: 33904
+- Duplicate IDs removed: 501
+- Invalid timestamps removed: 12
+- Near duplicates removed: 977
+- Missing engagement values: 1007
+- Cleaned posts: 32414
+- Bot-like posts: 3747
+- English posts: 27556
+
+### Sentiment Analysis Results
+- Original lexicon size: 67
+- Extended lexicon size: 84
+- New sentiment words added: 17
+- Coverage before: 53.95%
+- Coverage after: 70.65%
+- Improvement: 16.70 percentage points
+- Positive posts: 10656
+- Negative posts: 8111
+- Neutral posts: 8789
+
+### Conclusion
+The extended lexicon improved sentiment
+coverage. Bot detection and sentiment
+classification are rule-based and have
+limitations.
