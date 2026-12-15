@@ -39,3 +39,4 @@ Random seed: 42
 
 ## Input provenance and scope
 `data/raw_prices_daily.csv` is the original price input. `data/prices_daily.csv`, `daily_sentiment.csv` and `posts_scored.csv` are retained Part 2 exports; the notebook rebuilds the price/sentiment panel. Run from this folder. Lag and pooled inference use available sentiment rows; sensitivity baseline uses at least three posts. AI assistance was used for code and documentation review.
+Validation completed in Google Colab.
