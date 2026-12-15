@@ -333,3 +333,9 @@ real-world testing are recommended.
 
 SQL and Pandas produced matching correlations and
 row counts, confirming computational consistency.
+## Reproducibility Note
+
+The SQL analysis uses SQLite and the four CSV
+datasets exported from Part 2. Matching SQL
+and Pandas results confirm computational
+consistency, but not predictive reliability.
