@@ -1,5 +1,6 @@
 # CryptoWatch Part 2 — NumPy & Pandas
 
+
 ## Run offline
 Install dependencies with `pip install -r requirements.txt` (once, before offline use). Open `cryptowatch_part2.ipynb` in Jupyter from this folder and Run All. All five input CSVs and helpers are local. Four output CSVs are written to `exports/`.
 
@@ -18,3 +19,12 @@ Left merge validated one-to-one on symbol/date; 4368 rows. Missing days remain N
 
 ## SQL exports
 coins: 8; prices_daily: 4300; daily_sentiment: 4245; posts_scored: 28081. MARKET is excluded from coin SQL exports. No three-post filter is applied to daily_sentiment export.
+## Export files
+
+The exports folder contains four CSV files
+for SQL analysis in Part 3:
+
+- coins.csv
+- prices_daily.csv
+- daily_sentiment.csv
+- posts_scored.csv
